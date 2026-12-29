@@ -10,7 +10,7 @@ Packages required for R script:
 - flashClust v.1.1-4
 - topGO v2.64.0
 
-
+__________________________
 Description of data files:
 
 **Master_metadata.txt** - Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
