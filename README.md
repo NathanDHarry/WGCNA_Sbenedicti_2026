@@ -13,25 +13,27 @@ Packages required for R script:
 
 Description of data files:
 
-File Name                  |                  Description
-Master_metadata.txt
-Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
+Master_metadata.txt - Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
+
 Column descriptions:
-sampleName: A simple name identifying the family and developmental stage of the sample (for quick reference).
-Replicate: In a few cases, a second sequencing attempt was made for samples.
-crossID: Refers to the family the animal sampled belonged to. 
-populationOrigin:
-Genotype:
-Generation:
-MaternalGenotype:
-TissueType:
-PooledCount:
-Project:
-seq_Run:
-seq_Lane:
-fileName:
-Genome_assm2.annotated.gff
-Genome annotations file in ‘GFF3’ format
-transcripts_sf
-Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R packaged to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation.
+
+- sampleName: A simple name identifying the family and developmental stage of the sample (for quick reference).
+- Replicate: In a few cases, a second sequencing attempt was made for samples.
+- crossID: Refers to the family the animal sampled belonged to. 
+- populationOrigin:
+- Genotype:
+- Generation:
+- MaternalGenotype:
+- TissueType:
+- PooledCount:
+- Project:
+- seq_Run:
+- seq_Lane:
+- fileName:
+
+
+Genome_assm2.annotated.gff - Genome annotations file in ‘GFF3’ format
+
+
+transcripts_sf - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R packaged to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
 
