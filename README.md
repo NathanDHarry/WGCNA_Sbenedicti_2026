@@ -13,7 +13,7 @@ Packages required for R script:
 
 Description of data files:
 
-Master_metadata.txt - Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
+**Master_metadata.txt** - Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
 
 Column descriptions:
 
@@ -32,8 +32,8 @@ Column descriptions:
 - fileName:
 
 
-Genome_assm2.annotated.gff - Genome annotations file in ‘GFF3’ format
+**Genome_assm2.annotated.gff** - Genome annotations file in ‘GFF3’ format. Required to run R script. Available on Zenodo.
 
 
-transcripts_sf - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R packaged to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
+**transcripts_sf** - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R packaged to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
 
