@@ -13,7 +13,7 @@ Packages required for R script:
 __________________________
 Description of data files:
 
-**Master_metadata.txt** - Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
+**metadata.txt** - Table of metadata corresponding to each read quantification file in ‘transcripts_sf’. Used as the primary metadata reference in the WGCNA analysis R script.
 
 Column descriptions:
 
@@ -22,16 +22,14 @@ Column descriptions:
 - crossID: Refers to the family the animal sampled belonged to. 
 - populationOrigin: The geographic location of the original population the sample was taken from (animals are now maintained in lab populations).
 - Genotype: Refers to the morphotype of the sample (Planktotrophic or Lecithotrophic)
-- Generation: Not used. Refers to whether the sample is the result of a cross between populations or not.
-- MaternalGenotype: Not used. Similar to above
-- TissueType:
-- PooledCount:
-- Project:
-- seq_Run:
-- seq_Lane:
-- fileName:
+- Generation: Refers to whether the sample is the result of a cross between populations or not. (Not used in this analysis)
+- TissueType: The developmental stage of the sample.
+- PooledCount: The number of individual embryos pooled to create the RNAseq library. All pooled individuals are full-siblings.
+- seq_Run: Refers to the sequencing run the sample came from. A second round of sequencing was necessary for some samples.
+- seq_Lane: The lane on the sequencer on which the sample was sequenced. 
+- fileName: The name of the Salmon output file (contained in 'transcripts_sf') that contains the read quantifications for the sample. 
 
-WGCNA_analysis_Streblospio_benedicti.R - The R script used to perform the WGCNA analysis and generate related figures.
+**WGCNA_analysis_Streblospio_benedicti.R** - The R script used to perform the WGCNA analysis and generate related figures.
 
 **Genome_assm2.annotated.gff** - Genome annotations file in ‘GFF3’ format. Required to run R script. Available on Zenodo.
 
