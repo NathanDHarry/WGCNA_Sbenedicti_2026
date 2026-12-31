@@ -12,13 +12,11 @@ library(tidyverse)
 # Metadata ----------------------------------------------------------------
 # Read in metadata
 data.meta <- utils::read.table(file = "metadata.txt", header = TRUE, sep = "\t")
-# Trim metadata to project metadata
-data.meta <- data.meta[data.meta$Project == "timecourse",]
 # Set factor levels of metadata categories
 data.meta$sampleName <- as.character(data.meta$sampleName)
 data.meta$sampleID <- as.character(paste(data.meta$sampleName, data.meta$Replicate, data.meta$seq_Run, sep = "_"))
-data.meta$Generation <- factor(data.meta$Generation, levels = c("P0", "F1"))
-data.meta$Genotype <- factor(data.meta$Genotype, levels = c("PP", "LL", "PL", "LP"))
+data.meta$Generation <- factor(data.meta$Generation)
+data.meta$Genotype <- factor(data.meta$Genotype, levels = c("PP", "LL"))
 data.meta$crossID <- factor(data.meta$crossID, levels = unique(data.meta$crossID))
 data.meta$TissueType <- factor(data.meta$TissueType, levels = c("16cell", "blastula", "gastrula", "prototroch", "swimming", "1week"))
 data.meta$seq_Run <- factor(data.meta$seq_Run, levels = unique(data.meta$seq_Run))
