@@ -33,5 +33,5 @@ Column descriptions:
 
 **Genome_assm2.annotated.gff** - Genome annotations file in ‘GFF3’ format. Required to run R script. Available on Zenodo.
 
-**transcripts_sf** - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R package (in the script included) to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
+**transcripts_sf/** - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R package (in the script included) to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
 
