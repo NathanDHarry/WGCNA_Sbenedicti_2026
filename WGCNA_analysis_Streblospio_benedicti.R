@@ -11,7 +11,7 @@ library(tidyverse)
 
 # Metadata ----------------------------------------------------------------
 # Read in metadata
-data.meta <- utils::read.table(file = "Master_metadata.txt", header = TRUE, sep = "\t")
+data.meta <- utils::read.table(file = "metadata.txt", header = TRUE, sep = "\t")
 # Trim metadata to project metadata
 data.meta <- data.meta[data.meta$Project == "timecourse",]
 # Set factor levels of metadata categories
