@@ -1,5 +1,5 @@
 # WGCNA_Sbenedicti_2026
-Code and data associated with "Differential expression of chitin synthase underlies life history evolution in the marine polychaete Streblospio benedicti" by Nathan Harry, Olivia Borges, and Christina Zakas
+Code and data files associated with "Differential expression of chitin synthase underlies life history evolution in the marine polychaete Streblospio benedicti" by Nathan Harry, Olivia Borges, and Christina Zakas
 
 Packages required for R script: 
 - tidyverse v2.0.0
@@ -20,10 +20,10 @@ Column descriptions:
 - sampleName: A simple name identifying the family and developmental stage of the sample (for quick reference).
 - Replicate: In a few cases, a second sequencing attempt was made for samples.
 - crossID: Refers to the family the animal sampled belonged to. 
-- populationOrigin:
-- Genotype:
-- Generation:
-- MaternalGenotype:
+- populationOrigin: The geographic location of the original population the sample was taken from (animals are now maintained in lab populations).
+- Genotype: Refers to the morphotype of the sample (Planktotrophic or Lecithotrophic)
+- Generation: Not used. Refers to whether the sample is the result of a cross between populations or not.
+- MaternalGenotype: Not used. Similar to above
 - TissueType:
 - PooledCount:
 - Project:
@@ -31,9 +31,9 @@ Column descriptions:
 - seq_Lane:
 - fileName:
 
+WGCNA_analysis_Streblospio_benedicti.R - The R script used to perform the WGCNA analysis and generate related figures.
 
 **Genome_assm2.annotated.gff** - Genome annotations file in ‘GFF3’ format. Required to run R script. Available on Zenodo.
 
-
-**transcripts_sf** - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R packaged to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
+**transcripts_sf** - Expression quantification output from Salmon. Expression quantified at the transcript-feature level. Used with ‘tximport’ R package (in the script included) to summarize to the gene-feature level and provide the expression data for the WGCNA analysis. Format is Salmon’s main output format. For more information on Salmon’s output, see Salmon documentation at https://salmon.readthedocs.io/en/latest/file_formats.html.
 
